@@ -41,13 +41,10 @@ def calci():
     print('4.division')
     choice=input('Enter your choice')
     if choice=="1":
-        k,y=[],1
+        
         print("enter a number you want to mul and")
-        while y!=0:
-            k.append(int(input("enter a number: ")))
-            print("enter 0 to stop ")
-            print("enter 1 t continue adding ")
-            y=int(input())
+        y=input("enter a number by , seprated ")
+        k=[int(i) for i in y.split(",")]
 
         m=Multiplication(*k)
         return m.result()
